@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pyc
+#system and editor files
+*.txt
+*.log
+.DS_Store
+# Development-only files
+run_bot.bat
+*.md
+#Environment files
+.env
