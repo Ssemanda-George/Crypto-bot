@@ -1,0 +1,57 @@
+========================================
+  CryptoPulse Bot - How to Start
+========================================
+
+QUICK START:
+------------
+Just double-click: run_bot.bat
+
+MANUAL START:
+-------------
+1. Open Terminal/PowerShell in this folder
+2. Run: python CryptoPulse_bot.py
+
+WHAT WAS FIXED:
+---------------
+✓ Fixed "Could not open input file" error
+✓ Added proper error handling in main()
+✓ Improved process cleanup (kill_bot.py)
+✓ Enhanced run_bot.bat with checks
+✓ Added UTF-8 encoding support
+✓ Fixed app.stop() scope issues
+✓ Created test_bot.py for verification
+
+SUPPORTED COINS:
+----------------
+- BTC, ETH, BNB
+- SOL, ADA, MATIC
+- DOT, AVAX, LINK
+- LTC, XRP, DOGE
+
+FEATURES:
+---------
+✓ Real-time prices (12+ coins)
+✓ 24-hour price changes
+✓ RSI trading signals
+✓ Crypto news
+✓ VIP subscription info
+
+TROUBLESHOOTING:
+----------------
+If you see "Conflict" error:
+→ Run: python kill_bot.py
+→ Then: python CryptoPulse_bot.py
+
+If bot won't start:
+→ Run: python test_bot.py
+→ Check for error messages
+
+For help:
+→ Check QUICK_START.md
+→ Check README.md
+
+========================================
+
+
+
+

@@ -2,7 +2,7 @@ __pycache__/
 .venv/
 *.pyc
 #system and editor files
-*.txt
+# *.txt
 *.log
 .DS_Store
 # Development-only files
